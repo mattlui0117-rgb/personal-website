@@ -23,8 +23,9 @@ export const slides: Img[] = [
   {"src": "/images/home/02.jpg", "width": 2199, "height": 936, "alt": "Timeless Convergence"},
   {"src": "/images/home/03.jpg", "width": 2199, "height": 1146, "alt": "Urban Commons"},
   {"src": "/images/home/04.jpg", "width": 2199, "height": 936, "alt": "The Agora"},
-  {"src": "/images/home/05.jpg", "width": 2158, "height": 2198, "alt": "Archipelagic Paradoxes, the port"},
-  {"src": "/images/home/06.jpg", "width": 2199, "height": 1555, "alt": "Charged Interstitials"},
+  {"src": "/images/archipelagic-paradoxes/23.jpg", "width": 3840, "height": 2160, "alt": "Archipelagic Paradoxes, the port"},
+  {"src": "/images/charged-interstitials/01.jpg", "width": 1701, "height": 885, "alt": "Charged Interstitials"},
+  {"src": "/images/swarm-mobility/09.jpg", "width": 1890, "height": 2198, "alt": "Swarm Mobility"},
 ];
 
 export const projects: Project[] = [
@@ -108,9 +109,12 @@ export const projects: Project[] = [
       "The proposal explores the tension between speed and local agency by leveraging the swarm intelligence of autonomous vehicles. Rather than enforcing a single optimised route, the project introduces an elastic, on-demand system where users actively participate in route selection. Infrastructure becomes adaptive, responding to temporal events, environmental conditions, and programmatic attractors.",
       "The counter-proposal to the original submerged floating tunnel is a diverged route with stratified tunnels, catering to different programmatic needs along the journey.",
     ],
-    cover: "/images/swarm-mobility/01.jpg",
-    thumbs: ["/images/swarm-mobility/04.jpg", "/images/swarm-mobility/09.jpg", "/images/swarm-mobility/05.jpg", "/images/swarm-mobility/11.jpg", "/images/swarm-mobility/10.jpg", "/images/swarm-mobility/12.jpg"],
+    cover: "/images/swarm-mobility/09.jpg",
+    thumbs: ["/images/swarm-mobility/04.jpg", "/images/swarm-mobility/01.jpg", "/images/swarm-mobility/05.jpg", "/images/swarm-mobility/11.jpg", "/images/swarm-mobility/10.jpg", "/images/swarm-mobility/12.jpg"],
     rows: [
+      [
+        {"src": "/images/swarm-mobility/09.jpg", "width": 1890, "height": 2198, "alt": "Three transit territories"},
+      ],
       [
         {"src": "/images/swarm-mobility/01.jpg", "width": 1701, "height": 1268, "alt": "Counter design of the submerged floating tunnel"},
       ],
@@ -128,7 +132,6 @@ export const projects: Project[] = [
       [
         {"src": "/images/swarm-mobility/07.jpg", "width": 1202, "height": 1700, "alt": "Work city: diffuse route"},
         {"src": "/images/swarm-mobility/08.jpg", "width": 1202, "height": 1700, "alt": "Fun city: no-return route"},
-        {"src": "/images/swarm-mobility/09.jpg", "width": 1890, "height": 2198, "alt": "Three transit territories"},
       ],
       [
         {"src": "/images/swarm-mobility/10.jpg", "width": 2201, "height": 1193, "alt": "V2X communication and edge computing servers"},
@@ -156,9 +159,12 @@ export const projects: Project[] = [
       "A port, or a table, is designed to encapsulate the cyclical consumption in nature. It remembers the history of whales being hunted by Azorean sailors.",
       "Seasonal feasts happen on the flensing platform in Porto Pim. Now it is a place of ritual, part table and part jetty, to watch the whales live. People bring their own desires around the table. Discarded bones are constantly flushed back into the sea.",
     ],
-    cover: "/images/archipelagic-paradoxes/01.jpg",
-    thumbs: ["/images/archipelagic-paradoxes/09.jpg", "/images/archipelagic-paradoxes/14.jpg", "/images/archipelagic-paradoxes/08.jpg", "/images/archipelagic-paradoxes/05.jpg", "/images/archipelagic-paradoxes/12.jpg", "/images/archipelagic-paradoxes/19.jpg"],
+    cover: "/images/archipelagic-paradoxes/23.jpg",
+    thumbs: ["/images/archipelagic-paradoxes/09.jpg", "/images/archipelagic-paradoxes/01.jpg", "/images/archipelagic-paradoxes/08.jpg", "/images/archipelagic-paradoxes/05.jpg", "/images/archipelagic-paradoxes/12.jpg", "/images/archipelagic-paradoxes/19.jpg"],
     rows: [
+      [
+        {"src": "/images/archipelagic-paradoxes/23.jpg", "width": 3840, "height": 2160, "alt": "The port, part table and part jetty"},
+      ],
       [
         {"src": "/images/archipelagic-paradoxes/01.jpg", "width": 2199, "height": 1172, "alt": "The caravan at dusk"},
       ],
@@ -183,9 +189,6 @@ export const projects: Project[] = [
         {"src": "/images/archipelagic-paradoxes/11.jpg", "width": 1700, "height": 1202, "alt": "Occupational map of Terceira"},
         {"src": "/images/archipelagic-paradoxes/12.jpg", "width": 1700, "height": 1202, "alt": "Occupational map of São Miguel"},
         {"src": "/images/archipelagic-paradoxes/13.jpg", "width": 1700, "height": 1202, "alt": "Occupational map of Pico"},
-      ],
-      [
-        {"src": "/images/archipelagic-paradoxes/14.jpg", "width": 1701, "height": 957, "alt": "Still from a short film of the port"},
       ],
       [
         {"src": "/images/archipelagic-paradoxes/15.jpg", "width": 1701, "height": 957, "alt": "Film still"},

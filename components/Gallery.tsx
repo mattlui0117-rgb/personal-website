@@ -41,7 +41,7 @@ export default function Gallery({ rows, layout = "justified", captions = false, 
                 const ratio = image.width / image.height;
                 const share = layout === "grid" ? 33 : Math.ceil((ratio / total) * 100);
                 return (
-                  <figure key={image.src} style={layout === "justified" ? { flexGrow: ratio } : undefined}>
+                  <figure key={image.src} style={layout === "justified" ? { flexGrow: ratio / total } : undefined}>
                     <button onClick={() => setCurrent(n)} aria-label={`View larger: ${image.alt}`}>
                       <Image
                         src={image.src}
