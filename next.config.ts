@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
-// Images are served from /public for now. To move to Cloudinary later, upload
-// them and point `src` in content/projects.ts at a Cloudinary image loader.
-const nextConfig: NextConfig = {};
+// With a Cloudinary cloud name in .env.local, images come from Cloudinary.
+// Without one, they are served from /public as before.
+const nextConfig: NextConfig = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME
+  ? { images: { loader: "custom", loaderFile: "./lib/cloudinary-loader.ts" } }
+  : {};
 
 export default nextConfig;
